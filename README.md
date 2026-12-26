@@ -97,10 +97,21 @@ Integrated two external threat intelligence platforms with Wazuh to support secu
 | Wazuh Server | Operational |
 | Kali Linux Agent | Active |
 | Windows 11 Agent | Active |
-| AbuseIPDB | Integrated |
-| VirusTotal | Integrated |
-| Security Event Validation | Pending |
-| Threat Intelligence Validation | Pending |
+| AbuseIPDB | Configured |
+| VirusTotal | Integrated and Verified |
+| Security Event Collection | Verified |
+| Custom SSH Detection Rules | Verified |
+| VirusTotal Event Validation | Completed |
+| AbuseIPDB Enrichment Validation | Pending |
+
+## Implementation Evidence
+
+The following screenshots demonstrate the Wazuh SIEM
+deployment, endpoint connectivity, security monitoring,
+VirusTotal integration, AbuseIPDB configuration and
+custom SSH detection rules.
+
+[View Implementation Screenshots](screenshots/README.md)
 
 ## Troubleshooting
 
