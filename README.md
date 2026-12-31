@@ -113,6 +113,17 @@ custom SSH detection rules.
 
 [View Implementation Screenshots](screenshots/README.md)
 
+## Security and Privacy Notice
+
+This project was conducted in a personal virtualized home lab.
+
+Private IP addresses are intentionally displayed to demonstrate
+network architecture, endpoint communication and security event
+correlation.
+
+All authentication simulations and security monitoring activities
+were performed in a controlled environment.
+
 ## Troubleshooting
 
 ### Windows Agent Installation — Error 1619
