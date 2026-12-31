@@ -113,6 +113,15 @@ custom SSH detection rules.
 
 [View Implementation Screenshots](screenshots/README.md)
 
+## Security Investigations
+
+The following case studies demonstrate hands-on security alert triage,
+endpoint investigation, SIEM event correlation and incident reporting.
+
+| Case ID | Investigation | Tools | Status |
+|---|---|---|---|
+| SOC-001 | [Windows Failed Authentication Analysis](investigations/01-windows-failed-authentication/README.md) | Wazuh, PowerShell, Event Viewer | Completed |
+
 ## Security and Privacy Notice
 
 This project was conducted in a personal virtualized home lab.
